@@ -1,0 +1,14 @@
+services:
+  api:
+    command:
+      - uvicorn
+      - minimal_rag.main:app
+      - --host
+      - 127.0.0.1
+      - --port
+      - "${RAG_API_PORT:-18080}"
+      - --reload
+      - --reload-dir
+      - /app/minimal_rag
+    volumes:
+      - ./minimal_rag:/app/minimal_rag:ro

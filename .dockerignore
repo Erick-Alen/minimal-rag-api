@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!minimal_rag/
+!minimal_rag/**/*.py

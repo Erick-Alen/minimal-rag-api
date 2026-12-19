@@ -1,0 +1,5 @@
+.venv/
+.models/
+.data/
+.ruff_cache/
+__pycache__/

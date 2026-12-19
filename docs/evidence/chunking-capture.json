@@ -1,0 +1,3116 @@
+{
+  "captured_at_utc": "2026-12-14T17:22:46.608140+00:00",
+  "embedding_model": "Qwen3-Embedding-0.6B Q8_0",
+  "queries": [
+    {
+      "id": "Q1",
+      "question": "Which radio channel should staff use during the Sunday backup?",
+      "evidence": [
+        {
+          "document": "clinic-guide.txt",
+          "quote": "The emergency contact for the Sunday backup window is radio channel 47."
+        }
+      ],
+      "answer_terms": [
+        "47"
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "When does the Harbor Clinic reboot its offline booking system on Tuesdays?",
+      "evidence": [
+        {
+          "document": "clinic-guide.txt",
+          "quote": "On Tuesdays, the offline appointment registry restarts at 06:45."
+        }
+      ],
+      "answer_terms": [
+        "06:45"
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "A que horas o público pode entrar na oficina de impressão?",
+      "evidence": [
+        {
+          "document": "oficina-guia.txt",
+          "quote": "As portas para participantes abrem às 09:10."
+        }
+      ],
+      "answer_terms": [
+        "09:10"
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "Quando os voluntários podem entrar na oficina?",
+      "evidence": [
+        {
+          "document": "oficina-equipe.txt",
+          "quote": "A entrada dos voluntários abre às 07:55."
+        }
+      ],
+      "answer_terms": [
+        "07:55"
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "Qual é o último dia para cancelar a oficina e receber todo o valor de volta?",
+      "evidence": [
+        {
+          "document": "oficina-guia.txt",
+          "quote": "O último dia para solicitar reembolso integral é 12 de junho."
+        }
+      ],
+      "answer_terms": [
+        "12 de junho"
+      ]
+    },
+    {
+      "id": "Q6",
+      "question": "What replaced REST polling on the support dashboard?",
+      "evidence": [
+        {
+          "document": "rollout-note.txt",
+          "quote": "The support dashboard migrated from REST polling to webhooks."
+        }
+      ],
+      "answer_terms": [
+        "webhooks"
+      ]
+    },
+    {
+      "id": "Q7",
+      "question": "What is the difference in months between the end of field trial and the end of public rollout?",
+      "evidence": [
+        {
+          "document": "field-trial.txt",
+          "quote": "The field trial ended in February 2026."
+        },
+        {
+          "document": "rollout-note.txt",
+          "quote": "The public rollout ended in November 2026."
+        }
+      ],
+      "answer_terms": [
+        "9 months"
+      ]
+    },
+    {
+      "id": "Q8",
+      "question": "A que horas abrem as entradas do público e dos voluntários da oficina?",
+      "evidence": [
+        {
+          "document": "oficina-guia.txt",
+          "quote": "As portas para participantes abrem às 09:10."
+        },
+        {
+          "document": "oficina-equipe.txt",
+          "quote": "A entrada dos voluntários abre às 07:55."
+        }
+      ],
+      "answer_terms": [
+        "09:10",
+        "07:55"
+      ]
+    },
+    {
+      "id": "Q9",
+      "question": "At which hospital was the support dashboard deployed?",
+      "evidence": [],
+      "answer_terms": []
+    },
+    {
+      "id": "Q10",
+      "question": "O que leva um bolo de cenoura?",
+      "evidence": [],
+      "answer_terms": []
+    },
+    {
+      "id": "Q11",
+      "question": "Which light indicates a faulty temperature sensor on the vaccine refrigerator?",
+      "evidence": [
+        {
+          "document": "clinic-guide.txt",
+          "quote": "A red indicator on that controller means the temperature sensor needs attention"
+        }
+      ],
+      "answer_terms": [
+        "red"
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "Onde entra quem dá aula e onde entra quem participa da oficina?",
+      "evidence": [
+        {
+          "document": "oficina-guia.txt",
+          "quote": "O público chega pela entrada principal"
+        },
+        {
+          "document": "oficina-guia.txt",
+          "quote": "Os instrutores recebem seus materiais pela porta lateral."
+        }
+      ],
+      "answer_terms": [
+        "entrada principal",
+        "porta lateral"
+      ]
+    },
+    {
+      "id": "Q13",
+      "question": "Onde a chave da oficina deve ser devolvida?",
+      "evidence": [
+        {
+          "document": "oficina-equipe.txt",
+          "quote": "A chave deve ser entregue no balcão do prédio."
+        }
+      ],
+      "answer_terms": [
+        "balcão"
+      ]
+    },
+    {
+      "id": "Q14",
+      "question": "What has to match the case report form before a returned water sensor is cleared for use?",
+      "evidence": [
+        {
+          "document": "field-trial.txt",
+          "quote": "An engineer checks that every serial number matches its case report form before a unit is cleared for use."
+        }
+      ],
+      "answer_terms": [
+        "serial number"
+      ]
+    },
+    {
+      "id": "Q15",
+      "question": "Which system went live at North Hospital and which system moved to webhooks?",
+      "evidence": [
+        {
+          "document": "rollout-note.txt",
+          "quote": "The telemetry system was deployed at North Hospital."
+        },
+        {
+          "document": "rollout-note.txt",
+          "quote": "The support dashboard migrated from REST polling to webhooks."
+        }
+      ],
+      "answer_terms": [
+        "telemetry",
+        "support dashboard"
+      ]
+    }
+  ],
+  "variants": {
+    "fixed": {
+      "chunks": [
+        {
+          "id": "clinic-guide:1",
+          "filename": "clinic-guide.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "The Harbor Clinic operates a community health desk for people who already have an appointment. The entrance faces the ferry terminal, with bicycles parked near a separate side gate. A volunteer at the gate directs visitors toward reception rather than the supply rooms. The team meets before the desk opens to review appointment changes and arrange interpreters. Printed forms are available at reception for visitors who cannot complete the online form. Staff carry paper schedules during maintenance and return them to a locked cabinet at the end of the day. The equipment officer checks cables. The emergency contact for the"
+        },
+        {
+          "id": "clinic-guide:2",
+          "filename": "clinic-guide.txt",
+          "start_word": 100,
+          "end_word": 200,
+          "snippet": "Sunday backup window is radio channel 47. The Sunday backup runs from the equipment room while the appointment desk is closed. An incident that affects patient records needs a written note describing when it started and which terminal showed the problem. Staff should avoid copying record contents into those notes. When a new paper schedule arrives, the shift lead removes the old copy so volunteers have a consistent list of bookings. On Tuesdays, the offline appointment registry restarts at 06:45. The operations team checks the Tuesday restart in the server room. Routine visitors still check in at the front desk."
+        },
+        {
+          "id": "clinic-guide:3",
+          "filename": "clinic-guide.txt",
+          "start_word": 200,
+          "end_word": 236,
+          "snippet": "The vaccine refrigerator has a separate controller and remains on during the appointment registry restart. A red indicator on that controller means the temperature sensor needs attention, and an amber indicator means the door is open."
+        },
+        {
+          "id": "oficina-guia:1",
+          "filename": "oficina-guia.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "O encontro de impressão acontece numa oficina comunitária perto da estação. O público chega pela entrada principal e apresenta o ingresso na mesa de recepção. Os instrutores recebem seus materiais pela porta lateral. Há uma área para guardar bolsas e casacos antes de entrar na sala de impressão. O espaço oferece água em um bebedouro e pede que as garrafas fiquem longe das mesas que recebem tinta. Pessoas que precisarem de orientação podem pedir ajuda a qualquer monitor identificado pelo avental da equipe. As portas para participantes abrem às 09:10. A primeira atividade é uma demonstração de como preparar o"
+        },
+        {
+          "id": "oficina-guia:2",
+          "filename": "oficina-guia.txt",
+          "start_word": 100,
+          "end_word": 200,
+          "snippet": "papel. Cada pessoa recebe um conjunto de ferramentas limpas, identificado pelo número da mesa. Os monitores podem trocar ferramentas com defeito durante o evento e anotam a troca no formulário da sala. A organização guarda materiais excedentes para a próxima oficina. Quem fez inscrição para observar a aula ocupa os bancos perto da parede. O último dia para solicitar reembolso integral é 12 de junho. Cancelamentos posteriores geram um crédito para outro encontro. A equipe envia as instruções por mensagem ao endereço de contato registrado na inscrição. É possível transferir o ingresso para outra pessoa mediante aviso prévio. Os horários"
+        },
+        {
+          "id": "oficina-guia:3",
+          "filename": "oficina-guia.txt",
+          "start_word": 200,
+          "end_word": 223,
+          "snippet": "da oficina seguem o horário local da estação. Para entrar em contato sobre acessibilidade, o visitante pode mandar uma mensagem para a recepção."
+        },
+        {
+          "id": "oficina-equipe:1",
+          "filename": "oficina-equipe.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "A oficina de impressão depende de uma equipe de voluntários para montar as mesas e verificar os materiais. Os voluntários chegam pela lateral do prédio. A pessoa responsável pela abertura pega a chave com o zelador e espera a confirmação de que o corredor está liberado. A montagem começa pela sala maior, onde ficam as caixas de papel. As pessoas que chegam depois da montagem recebem as orientações no corredor em vez de interromper a demonstração. A entrada dos voluntários abre às 07:55. O treinamento da equipe inclui como organizar a fila de participantes, conferir ingressos e encaminhar pessoas à"
+        },
+        {
+          "id": "oficina-equipe:2",
+          "filename": "oficina-equipe.txt",
+          "start_word": 100,
+          "end_word": 200,
+          "snippet": "sala certa. Cada monitor usa um avental que identifica sua função. A lista de nomes permanece na recepção e pode ser usada apenas para conferir a escala. A organização deixa um carrinho ao lado da porta para quem precisar levar materiais pesados. A equipe guarda equipamentos antes de sair do local. Depois que o público deixa a sala, os monitores juntam os aventais em uma caixa e limpam as mesas. Os materiais que podem ser reutilizados ficam na prateleira de cima. Um auxiliar verifica as janelas e registra os objetos esquecidos. A chave deve ser entregue no balcão do prédio."
+        },
+        {
+          "id": "field-trial:1",
+          "filename": "field-trial.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "The field trial compares several water sensors at community gardens. The staff placed the sensors in raised beds, planters, and shaded plots to see whether the readings tracked changes in soil conditions. Each garden used the same printed case report form and the same schedule for checking the equipment. The team kept a record of replacement batteries and moved equipment only after notifying the site coordinator. The field engineer checked every returned unit before the warehouse prepared it for another study. The field trial ended in February 2026. The field notebook describes the final day of routine monitoring and lists"
+        },
+        {
+          "id": "field-trial:2",
+          "filename": "field-trial.txt",
+          "start_word": 100,
+          "end_word": 200,
+          "snippet": "the sites that sent back their sensors. The training schedule documents a separate meeting for site coordinators, scheduled before monitoring began. Participants took part in the study without receiving access to the prototype dashboard, and gardeners received a short handout at the end. Returned sensors should be packed with their identification cards and shipped to the laboratory. The warehouse records whether protective cases are damaged. An engineer checks that every serial number matches its case report form before a unit is cleared for use. The laboratory publishes a list of cleared units to the internal equipment directory. Garden coordinators can"
+        },
+        {
+          "id": "field-trial:3",
+          "filename": "field-trial.txt",
+          "start_word": 200,
+          "end_word": 207,
+          "snippet": "request replacement instructions through the equipment desk."
+        },
+        {
+          "id": "rollout-note:1",
+          "filename": "rollout-note.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "The public rollout provides a stable reporting dashboard for municipal gardens after a limited field trial. The operations group reviewed the rollout schedule with site coordinators and shared guides for entering observations. Each person received a notice explaining where to report problems and how to see changes from the previous release. The software team reserved a separate environment for demos, and the support group trained administrators using fictional observations. Sites kept their older installation active while they validated the new reporting flow. The public rollout ended in November 2026. A post-release review asked coordinators which reports they could now finish"
+        },
+        {
+          "id": "rollout-note:2",
+          "filename": "rollout-note.txt",
+          "start_word": 100,
+          "end_word": 200,
+          "snippet": "with fewer manual steps. The meeting minutes noted that several teams wanted more training on exporting records. The operations group kept a list of unresolved issues and tracked those issues through the next maintenance window. The telemetry system was deployed at North Hospital. The support dashboard migrated from REST polling to webhooks. The support dashboard deployment site has not been recorded. The telemetry service and the dashboard have separate release records. Support agents should use the dashboard migration notes when diagnosing a webhook delivery problem. The operator records each delivery attempt by date and checks whether the destination verified the"
+        },
+        {
+          "id": "rollout-note:3",
+          "filename": "rollout-note.txt",
+          "start_word": 200,
+          "end_word": 201,
+          "snippet": "event."
+        }
+      ],
+      "retrieval": [
+        {
+          "id": "Q1",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.7151742407783414
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.44045187355434545
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4084121110562121
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.39647662022570485
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.39622018303455575
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.36677153011475605
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.33959313271004754
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.3387520217151655
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "The emergency contact for the Sunday backup window is radio channel 47.",
+              "ranks": []
+            }
+          ],
+          "complete_at": {
+            "2": false,
+            "4": false,
+            "8": false
+          },
+          "intact_in_index": false,
+          "tokens_at_4": 271,
+          "complete_within_tokens": {
+            "256": false,
+            "512": false
+          }
+        },
+        {
+          "id": "Q2",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.7334740161895752
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.6352138112549133
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4747709318858949
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.44460557236092035
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4377475380897522
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4236467228146368
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4142997984379472
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.41065239906311035
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "On Tuesdays, the offline appointment registry restarts at 06:45.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 452,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q3",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.7400444966567906
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.6955582318042655
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.5649267771796451
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.512647286434391
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.509618372298382
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.5084024374724887
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4589241606317729
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4410474431826905
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "As portas para participantes abrem às 09:10.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 461,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q4",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.7583229767776426
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6460188031196594
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.5976049900054932
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.5666885544862915
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.5424400729668165
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.5114137530326843
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.5091719031333923
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.49738192558288574
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A entrada dos voluntários abre às 07:55.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 589,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q5",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.6863998379230454
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.5432627473316949
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.5368472497715728
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.5231409072875977
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.48457540525720755
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.48433175683021545
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.477773203783429
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.44950777292251587
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "O último dia para solicitar reembolso integral é 12 de junho.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 292,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q6",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6707660559504681
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.513209492755502
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.470494433358146
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4389111959285257
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.42064552245600617
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.40387661468615
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.3554644988615663
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.3528070256950566
+            }
+          ],
+          "evidence": [
+            {
+              "document": "rollout-note.txt",
+              "quote": "The support dashboard migrated from REST polling to webhooks.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 351,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q7",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.6267306021830286
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.5611248873993832
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.46024769781543706
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.44013512134552313
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4179376461580222
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.372717477517279
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.35989136338881544
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.3521004109322786
+            }
+          ],
+          "evidence": [
+            {
+              "document": "field-trial.txt",
+              "quote": "The field trial ended in February 2026.",
+              "ranks": [
+                2
+              ]
+            },
+            {
+              "document": "rollout-note.txt",
+              "quote": "The public rollout ended in November 2026.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 450,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q8",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.7021866053994481
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6526824831962585
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.568688111564163
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.5564893649962358
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.5371714234352112
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4859194304323029
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.47531250266358327
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.4413946568965912
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "As portas para participantes abrem às 09:10.",
+              "ranks": [
+                2
+              ]
+            },
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A entrada dos voluntários abre às 07:55.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 515,
+          "complete_within_tokens": {
+            "256": false,
+            "512": true
+          }
+        },
+        {
+          "id": "Q9",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6721534733909497
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.53808251250282
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.49654598523813465
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.45629535485194217
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.44523283512788026
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.42278175286109154
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.42059881748553585
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.39031122297976095
+            }
+          ],
+          "evidence": [],
+          "complete_at": null,
+          "intact_in_index": null,
+          "tokens_at_4": 341,
+          "complete_within_tokens": {
+            "256": null,
+            "512": null
+          }
+        },
+        {
+          "id": "Q10",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.3898720806913334
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.32550910115242004
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.2788538634777069
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.26919285265186
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.25554741190515207
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.2521942333040904
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.250574298220107
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.24561065435409546
+            }
+          ],
+          "evidence": [],
+          "complete_at": null,
+          "intact_in_index": null,
+          "tokens_at_4": 206,
+          "complete_within_tokens": {
+            "256": null,
+            "512": null
+          }
+        },
+        {
+          "id": "Q11",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.859237790107727
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.44161170721054077
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.4000352919101715
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.3992729187011719
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.3424729014916963
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.3407832485670821
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.3389507532119751
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.3291670778145517
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "A red indicator on that controller means the temperature sensor needs attention",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 273,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q12",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6139477125437441
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.5861897293868765
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.5132697667697163
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4945807165407281
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.46615559064414636
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.460660161932698
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4591074151066734
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.4442252549990868
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "O público chega pela entrada principal",
+              "ranks": [
+                1
+              ]
+            },
+            {
+              "document": "oficina-guia.txt",
+              "quote": "Os instrutores recebem seus materiais pela porta lateral.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 482,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q13",
+          "hits": [
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.6068269195207038
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.5203424537079816
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.48429554607245606
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.4699269375183268
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4582964455065992
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.45808931935365904
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.44929857400949547
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.42473311497965816
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A chave deve ser entregue no balcão do prédio.",
+              "ranks": [
+                4
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": false,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 328,
+          "complete_within_tokens": {
+            "256": false,
+            "512": true
+          }
+        },
+        {
+          "id": "Q14",
+          "hits": [
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.6566709671420448
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.6388266467348734
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4778679298083749
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4578990613161966
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.45542846221582267
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.41236294022467224
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.40987252114683637
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.3906643986701993
+            }
+          ],
+          "evidence": [
+            {
+              "document": "field-trial.txt",
+              "quote": "An engineer checks that every serial number matches its case report form before a unit is cleared for use.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 273,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q15",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6339315742789129
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.4995576143001088
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.48000201463711356
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.47134621355969375
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4626116294447076
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4490239456005083
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4386278558186354
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.40687466880305634
+            }
+          ],
+          "evidence": [
+            {
+              "document": "rollout-note.txt",
+              "quote": "The telemetry system was deployed at North Hospital.",
+              "ranks": [
+                1
+              ]
+            },
+            {
+              "document": "rollout-note.txt",
+              "quote": "The support dashboard migrated from REST polling to webhooks.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 452,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        }
+      ]
+    },
+    "overlap": {
+      "chunks": [
+        {
+          "id": "clinic-guide:1",
+          "filename": "clinic-guide.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "The Harbor Clinic operates a community health desk for people who already have an appointment. The entrance faces the ferry terminal, with bicycles parked near a separate side gate. A volunteer at the gate directs visitors toward reception rather than the supply rooms. The team meets before the desk opens to review appointment changes and arrange interpreters. Printed forms are available at reception for visitors who cannot complete the online form. Staff carry paper schedules during maintenance and return them to a locked cabinet at the end of the day. The equipment officer checks cables. The emergency contact for the"
+        },
+        {
+          "id": "clinic-guide:2",
+          "filename": "clinic-guide.txt",
+          "start_word": 75,
+          "end_word": 175,
+          "snippet": "during maintenance and return them to a locked cabinet at the end of the day. The equipment officer checks cables. The emergency contact for the Sunday backup window is radio channel 47. The Sunday backup runs from the equipment room while the appointment desk is closed. An incident that affects patient records needs a written note describing when it started and which terminal showed the problem. Staff should avoid copying record contents into those notes. When a new paper schedule arrives, the shift lead removes the old copy so volunteers have a consistent list of bookings. On Tuesdays, the offline"
+        },
+        {
+          "id": "clinic-guide:3",
+          "filename": "clinic-guide.txt",
+          "start_word": 150,
+          "end_word": 236,
+          "snippet": "When a new paper schedule arrives, the shift lead removes the old copy so volunteers have a consistent list of bookings. On Tuesdays, the offline appointment registry restarts at 06:45. The operations team checks the Tuesday restart in the server room. Routine visitors still check in at the front desk. The vaccine refrigerator has a separate controller and remains on during the appointment registry restart. A red indicator on that controller means the temperature sensor needs attention, and an amber indicator means the door is open."
+        },
+        {
+          "id": "oficina-guia:1",
+          "filename": "oficina-guia.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "O encontro de impressão acontece numa oficina comunitária perto da estação. O público chega pela entrada principal e apresenta o ingresso na mesa de recepção. Os instrutores recebem seus materiais pela porta lateral. Há uma área para guardar bolsas e casacos antes de entrar na sala de impressão. O espaço oferece água em um bebedouro e pede que as garrafas fiquem longe das mesas que recebem tinta. Pessoas que precisarem de orientação podem pedir ajuda a qualquer monitor identificado pelo avental da equipe. As portas para participantes abrem às 09:10. A primeira atividade é uma demonstração de como preparar o"
+        },
+        {
+          "id": "oficina-guia:2",
+          "filename": "oficina-guia.txt",
+          "start_word": 75,
+          "end_word": 175,
+          "snippet": "a qualquer monitor identificado pelo avental da equipe. As portas para participantes abrem às 09:10. A primeira atividade é uma demonstração de como preparar o papel. Cada pessoa recebe um conjunto de ferramentas limpas, identificado pelo número da mesa. Os monitores podem trocar ferramentas com defeito durante o evento e anotam a troca no formulário da sala. A organização guarda materiais excedentes para a próxima oficina. Quem fez inscrição para observar a aula ocupa os bancos perto da parede. O último dia para solicitar reembolso integral é 12 de junho. Cancelamentos posteriores geram um crédito para outro encontro. A equipe"
+        },
+        {
+          "id": "oficina-guia:3",
+          "filename": "oficina-guia.txt",
+          "start_word": 150,
+          "end_word": 223,
+          "snippet": "bancos perto da parede. O último dia para solicitar reembolso integral é 12 de junho. Cancelamentos posteriores geram um crédito para outro encontro. A equipe envia as instruções por mensagem ao endereço de contato registrado na inscrição. É possível transferir o ingresso para outra pessoa mediante aviso prévio. Os horários da oficina seguem o horário local da estação. Para entrar em contato sobre acessibilidade, o visitante pode mandar uma mensagem para a recepção."
+        },
+        {
+          "id": "oficina-equipe:1",
+          "filename": "oficina-equipe.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "A oficina de impressão depende de uma equipe de voluntários para montar as mesas e verificar os materiais. Os voluntários chegam pela lateral do prédio. A pessoa responsável pela abertura pega a chave com o zelador e espera a confirmação de que o corredor está liberado. A montagem começa pela sala maior, onde ficam as caixas de papel. As pessoas que chegam depois da montagem recebem as orientações no corredor em vez de interromper a demonstração. A entrada dos voluntários abre às 07:55. O treinamento da equipe inclui como organizar a fila de participantes, conferir ingressos e encaminhar pessoas à"
+        },
+        {
+          "id": "oficina-equipe:2",
+          "filename": "oficina-equipe.txt",
+          "start_word": 75,
+          "end_word": 175,
+          "snippet": "demonstração. A entrada dos voluntários abre às 07:55. O treinamento da equipe inclui como organizar a fila de participantes, conferir ingressos e encaminhar pessoas à sala certa. Cada monitor usa um avental que identifica sua função. A lista de nomes permanece na recepção e pode ser usada apenas para conferir a escala. A organização deixa um carrinho ao lado da porta para quem precisar levar materiais pesados. A equipe guarda equipamentos antes de sair do local. Depois que o público deixa a sala, os monitores juntam os aventais em uma caixa e limpam as mesas. Os materiais que podem ser"
+        },
+        {
+          "id": "oficina-equipe:3",
+          "filename": "oficina-equipe.txt",
+          "start_word": 150,
+          "end_word": 200,
+          "snippet": "local. Depois que o público deixa a sala, os monitores juntam os aventais em uma caixa e limpam as mesas. Os materiais que podem ser reutilizados ficam na prateleira de cima. Um auxiliar verifica as janelas e registra os objetos esquecidos. A chave deve ser entregue no balcão do prédio."
+        },
+        {
+          "id": "field-trial:1",
+          "filename": "field-trial.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "The field trial compares several water sensors at community gardens. The staff placed the sensors in raised beds, planters, and shaded plots to see whether the readings tracked changes in soil conditions. Each garden used the same printed case report form and the same schedule for checking the equipment. The team kept a record of replacement batteries and moved equipment only after notifying the site coordinator. The field engineer checked every returned unit before the warehouse prepared it for another study. The field trial ended in February 2026. The field notebook describes the final day of routine monitoring and lists"
+        },
+        {
+          "id": "field-trial:2",
+          "filename": "field-trial.txt",
+          "start_word": 75,
+          "end_word": 175,
+          "snippet": "warehouse prepared it for another study. The field trial ended in February 2026. The field notebook describes the final day of routine monitoring and lists the sites that sent back their sensors. The training schedule documents a separate meeting for site coordinators, scheduled before monitoring began. Participants took part in the study without receiving access to the prototype dashboard, and gardeners received a short handout at the end. Returned sensors should be packed with their identification cards and shipped to the laboratory. The warehouse records whether protective cases are damaged. An engineer checks that every serial number matches its case"
+        },
+        {
+          "id": "field-trial:3",
+          "filename": "field-trial.txt",
+          "start_word": 150,
+          "end_word": 207,
+          "snippet": "identification cards and shipped to the laboratory. The warehouse records whether protective cases are damaged. An engineer checks that every serial number matches its case report form before a unit is cleared for use. The laboratory publishes a list of cleared units to the internal equipment directory. Garden coordinators can request replacement instructions through the equipment desk."
+        },
+        {
+          "id": "rollout-note:1",
+          "filename": "rollout-note.txt",
+          "start_word": 0,
+          "end_word": 100,
+          "snippet": "The public rollout provides a stable reporting dashboard for municipal gardens after a limited field trial. The operations group reviewed the rollout schedule with site coordinators and shared guides for entering observations. Each person received a notice explaining where to report problems and how to see changes from the previous release. The software team reserved a separate environment for demos, and the support group trained administrators using fictional observations. Sites kept their older installation active while they validated the new reporting flow. The public rollout ended in November 2026. A post-release review asked coordinators which reports they could now finish"
+        },
+        {
+          "id": "rollout-note:2",
+          "filename": "rollout-note.txt",
+          "start_word": 75,
+          "end_word": 175,
+          "snippet": "while they validated the new reporting flow. The public rollout ended in November 2026. A post-release review asked coordinators which reports they could now finish with fewer manual steps. The meeting minutes noted that several teams wanted more training on exporting records. The operations group kept a list of unresolved issues and tracked those issues through the next maintenance window. The telemetry system was deployed at North Hospital. The support dashboard migrated from REST polling to webhooks. The support dashboard deployment site has not been recorded. The telemetry service and the dashboard have separate release records. Support agents should use"
+        },
+        {
+          "id": "rollout-note:3",
+          "filename": "rollout-note.txt",
+          "start_word": 150,
+          "end_word": 201,
+          "snippet": "to webhooks. The support dashboard deployment site has not been recorded. The telemetry service and the dashboard have separate release records. Support agents should use the dashboard migration notes when diagnosing a webhook delivery problem. The operator records each delivery attempt by date and checks whether the destination verified the event."
+        }
+      ],
+      "retrieval": [
+        {
+          "id": "Q1",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.7270050102774811
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.45082034024060813
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4084121110562121
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.3709386399668051
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.3641177524363326
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.36351613293636253
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.3607039559097278
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.35834581727820103
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "The emergency contact for the Sunday backup window is radio channel 47.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 381,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q2",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.7334740161895752
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.6091437935829163
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.5669224004103194
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4878338575363159
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4700390696525574
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4506503641605377
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.44460557236092035
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.4350696802139282
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "On Tuesdays, the offline appointment registry restarts at 06:45.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 439,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q3",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.7400444966567906
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.6955582318042655
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.5333733876570098
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.5319599667775623
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.512647286434391
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.5029075891646027
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4796550404717066
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.46803881132718383
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "As portas para participantes abrem às 09:10.",
+              "ranks": [
+                1,
+                4
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 640,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q4",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.7583229767776426
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.7269228317416562
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.6498899459838867
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6460188031196594
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.5976049900054932
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.5220944881439209
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.5130508542060852
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4831244935467546
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A entrada dos voluntários abre às 07:55.",
+              "ranks": [
+                1,
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 640,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q5",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.676250696182251
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.6527692675590515
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.525224001718999
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.48457540525720755
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.48433175683021545
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.47927752137184143
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.44950777292251587
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.4479110836982727
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "O último dia para solicitar reembolso integral é 12 de junho.",
+              "ranks": [
+                1,
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 549,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q6",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6323818156833001
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.6225881762083824
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.513209492755502
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4550889568057348
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4062162404849746
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.40387661468615
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.3782595508772002
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.35213316536346584
+            }
+          ],
+          "evidence": [
+            {
+              "document": "rollout-note.txt",
+              "quote": "The support dashboard migrated from REST polling to webhooks.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 390,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q7",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.6267306021830286
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.6146403184747518
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.5611248873993832
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.5500313311796596
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4059293028158373
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.372717477517279
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.3693075853998915
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.35311529915837714
+            }
+          ],
+          "evidence": [
+            {
+              "document": "field-trial.txt",
+              "quote": "The field trial ended in February 2026.",
+              "ranks": [
+                2,
+                3
+              ]
+            },
+            {
+              "document": "rollout-note.txt",
+              "quote": "The public rollout ended in November 2026.",
+              "ranks": [
+                1,
+                4
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 459,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q8",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.7021866053994481
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.6815151775334831
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6526824831962585
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.624750018119812
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.5371714234352112
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4893222451210022
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4589312672615051
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4473434357251793
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "As portas para participantes abrem às 09:10.",
+              "ranks": [
+                3,
+                4
+              ]
+            },
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A entrada dos voluntários abre às 07:55.",
+              "ranks": [
+                1,
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": false,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 640,
+          "complete_within_tokens": {
+            "256": false,
+            "512": true
+          }
+        },
+        {
+          "id": "Q9",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6542478398754552
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.628694672247609
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.53808251250282
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.49654598523813465
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.45115099701735395
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.4412243199713328
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.43228993704527074
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.400904309776554
+            }
+          ],
+          "evidence": [],
+          "complete_at": null,
+          "intact_in_index": null,
+          "tokens_at_4": 397,
+          "complete_within_tokens": {
+            "256": null,
+            "512": null
+          }
+        },
+        {
+          "id": "Q10",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.2759619951248169
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.2723342180252075
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.26919285265186
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.250574298220107
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.24919820574516682
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.24561065435409546
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.2444976270198822
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.2370724380016327
+            }
+          ],
+          "evidence": [],
+          "complete_at": null,
+          "intact_in_index": null,
+          "tokens_at_4": 551,
+          "complete_within_tokens": {
+            "256": null,
+            "512": null
+          }
+        },
+        {
+          "id": "Q11",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.6490433216094971
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.46857547760009766
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.42421722412109375
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.4000352919101715
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.3524014265776537
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.3477570414543152
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.34636205434799194
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.3389507532119751
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "A red indicator on that controller means the temperature sensor needs attention",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 394,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q12",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6139477125437441
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.5861897293868765
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.5709019559084213
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.5457323030909231
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.460660161932698
+            },
+            {
+              "chunk_id": "oficina-equipe:3",
+              "score": 0.42665641228388684
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.41376320041637493
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.36592204177844345
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "O público chega pela entrada principal",
+              "ranks": [
+                1
+              ]
+            },
+            {
+              "document": "oficina-guia.txt",
+              "quote": "Os instrutores recebem seus materiais pela porta lateral.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 640,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q13",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.48429554607245606
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.4814904177633055
+            },
+            {
+              "chunk_id": "oficina-equipe:3",
+              "score": 0.4775752113804348
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4610901314345044
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4572653608699253
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.45610774661073816
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.44929857400949547
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.42473311497965816
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A chave deve ser entregue no balcão do prédio.",
+              "ranks": [
+                3
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": false,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 470,
+          "complete_within_tokens": {
+            "256": false,
+            "512": true
+          }
+        },
+        {
+          "id": "Q14",
+          "hits": [
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.6388266467348734
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.5802908289605884
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.573839877476686
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.482363759420143
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4575824090936671
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.45542846221582267
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4326876063756716
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.4066991452395414
+            }
+          ],
+          "evidence": [
+            {
+              "document": "field-trial.txt",
+              "quote": "An engineer checks that every serial number matches its case report form before a unit is cleared for use.",
+              "ranks": [
+                3
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": false,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 408,
+          "complete_within_tokens": {
+            "256": false,
+            "512": true
+          }
+        },
+        {
+          "id": "Q15",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6247474737390125
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.5783937149761237
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.514000788748288
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.4995576143001088
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.47134621355969375
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.46401561474939745
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.42170472209765697
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4062073053779397
+            }
+          ],
+          "evidence": [
+            {
+              "document": "rollout-note.txt",
+              "quote": "The telemetry system was deployed at North Hospital.",
+              "ranks": [
+                1
+              ]
+            },
+            {
+              "document": "rollout-note.txt",
+              "quote": "The support dashboard migrated from REST polling to webhooks.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 390,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        }
+      ]
+    },
+    "paragraph": {
+      "chunks": [
+        {
+          "id": "clinic-guide:1",
+          "filename": "clinic-guide.txt",
+          "start_word": 0,
+          "end_word": 95,
+          "snippet": "The Harbor Clinic operates a community health desk for people who already have an appointment. The entrance faces the ferry terminal, with bicycles parked near a separate side gate. A volunteer at the gate directs visitors toward reception rather than the supply rooms. The team meets before the desk opens to review appointment changes and arrange interpreters. Printed forms are available at reception for visitors who cannot complete the online form. Staff carry paper schedules during maintenance and return them to a locked cabinet at the end of the day. The equipment officer checks cables."
+        },
+        {
+          "id": "clinic-guide:2",
+          "filename": "clinic-guide.txt",
+          "start_word": 95,
+          "end_word": 171,
+          "snippet": "The emergency contact for the Sunday backup window is radio channel 47. The Sunday backup runs from the equipment room while the appointment desk is closed. An incident that affects patient records needs a written note describing when it started and which terminal showed the problem. Staff should avoid copying record contents into those notes. When a new paper schedule arrives, the shift lead removes the old copy so volunteers have a consistent list of bookings."
+        },
+        {
+          "id": "clinic-guide:3",
+          "filename": "clinic-guide.txt",
+          "start_word": 171,
+          "end_word": 236,
+          "snippet": "On Tuesdays, the offline appointment registry restarts at 06:45. The operations team checks the Tuesday restart in the server room. Routine visitors still check in at the front desk. The vaccine refrigerator has a separate controller and remains on during the appointment registry restart. A red indicator on that controller means the temperature sensor needs attention, and an amber indicator means the door is open."
+        },
+        {
+          "id": "oficina-guia:1",
+          "filename": "oficina-guia.txt",
+          "start_word": 0,
+          "end_word": 83,
+          "snippet": "O encontro de impressão acontece numa oficina comunitária perto da estação. O público chega pela entrada principal e apresenta o ingresso na mesa de recepção. Os instrutores recebem seus materiais pela porta lateral. Há uma área para guardar bolsas e casacos antes de entrar na sala de impressão. O espaço oferece água em um bebedouro e pede que as garrafas fiquem longe das mesas que recebem tinta. Pessoas que precisarem de orientação podem pedir ajuda a qualquer monitor identificado pelo avental da equipe."
+        },
+        {
+          "id": "oficina-guia:2",
+          "filename": "oficina-guia.txt",
+          "start_word": 83,
+          "end_word": 154,
+          "snippet": "As portas para participantes abrem às 09:10. A primeira atividade é uma demonstração de como preparar o papel. Cada pessoa recebe um conjunto de ferramentas limpas, identificado pelo número da mesa. Os monitores podem trocar ferramentas com defeito durante o evento e anotam a troca no formulário da sala. A organização guarda materiais excedentes para a próxima oficina. Quem fez inscrição para observar a aula ocupa os bancos perto da parede."
+        },
+        {
+          "id": "oficina-guia:3",
+          "filename": "oficina-guia.txt",
+          "start_word": 154,
+          "end_word": 223,
+          "snippet": "O último dia para solicitar reembolso integral é 12 de junho. Cancelamentos posteriores geram um crédito para outro encontro. A equipe envia as instruções por mensagem ao endereço de contato registrado na inscrição. É possível transferir o ingresso para outra pessoa mediante aviso prévio. Os horários da oficina seguem o horário local da estação. Para entrar em contato sobre acessibilidade, o visitante pode mandar uma mensagem para a recepção."
+        },
+        {
+          "id": "oficina-equipe:1",
+          "filename": "oficina-equipe.txt",
+          "start_word": 0,
+          "end_word": 76,
+          "snippet": "A oficina de impressão depende de uma equipe de voluntários para montar as mesas e verificar os materiais. Os voluntários chegam pela lateral do prédio. A pessoa responsável pela abertura pega a chave com o zelador e espera a confirmação de que o corredor está liberado. A montagem começa pela sala maior, onde ficam as caixas de papel. As pessoas que chegam depois da montagem recebem as orientações no corredor em vez de interromper a demonstração."
+        },
+        {
+          "id": "oficina-equipe:2",
+          "filename": "oficina-equipe.txt",
+          "start_word": 76,
+          "end_word": 142,
+          "snippet": "A entrada dos voluntários abre às 07:55. O treinamento da equipe inclui como organizar a fila de participantes, conferir ingressos e encaminhar pessoas à sala certa. Cada monitor usa um avental que identifica sua função. A lista de nomes permanece na recepção e pode ser usada apenas para conferir a escala. A organização deixa um carrinho ao lado da porta para quem precisar levar materiais pesados."
+        },
+        {
+          "id": "oficina-equipe:3",
+          "filename": "oficina-equipe.txt",
+          "start_word": 142,
+          "end_word": 200,
+          "snippet": "A equipe guarda equipamentos antes de sair do local. Depois que o público deixa a sala, os monitores juntam os aventais em uma caixa e limpam as mesas. Os materiais que podem ser reutilizados ficam na prateleira de cima. Um auxiliar verifica as janelas e registra os objetos esquecidos. A chave deve ser entregue no balcão do prédio."
+        },
+        {
+          "id": "field-trial:1",
+          "filename": "field-trial.txt",
+          "start_word": 0,
+          "end_word": 81,
+          "snippet": "The field trial compares several water sensors at community gardens. The staff placed the sensors in raised beds, planters, and shaded plots to see whether the readings tracked changes in soil conditions. Each garden used the same printed case report form and the same schedule for checking the equipment. The team kept a record of replacement batteries and moved equipment only after notifying the site coordinator. The field engineer checked every returned unit before the warehouse prepared it for another study."
+        },
+        {
+          "id": "field-trial:2",
+          "filename": "field-trial.txt",
+          "start_word": 81,
+          "end_word": 143,
+          "snippet": "The field trial ended in February 2026. The field notebook describes the final day of routine monitoring and lists the sites that sent back their sensors. The training schedule documents a separate meeting for site coordinators, scheduled before monitoring began. Participants took part in the study without receiving access to the prototype dashboard, and gardeners received a short handout at the end."
+        },
+        {
+          "id": "field-trial:3",
+          "filename": "field-trial.txt",
+          "start_word": 143,
+          "end_word": 207,
+          "snippet": "Returned sensors should be packed with their identification cards and shipped to the laboratory. The warehouse records whether protective cases are damaged. An engineer checks that every serial number matches its case report form before a unit is cleared for use. The laboratory publishes a list of cleared units to the internal equipment directory. Garden coordinators can request replacement instructions through the equipment desk."
+        },
+        {
+          "id": "rollout-note:1",
+          "filename": "rollout-note.txt",
+          "start_word": 0,
+          "end_word": 82,
+          "snippet": "The public rollout provides a stable reporting dashboard for municipal gardens after a limited field trial. The operations group reviewed the rollout schedule with site coordinators and shared guides for entering observations. Each person received a notice explaining where to report problems and how to see changes from the previous release. The software team reserved a separate environment for demos, and the support group trained administrators using fictional observations. Sites kept their older installation active while they validated the new reporting flow."
+        },
+        {
+          "id": "rollout-note:2",
+          "filename": "rollout-note.txt",
+          "start_word": 82,
+          "end_word": 135,
+          "snippet": "The public rollout ended in November 2026. A post-release review asked coordinators which reports they could now finish with fewer manual steps. The meeting minutes noted that several teams wanted more training on exporting records. The operations group kept a list of unresolved issues and tracked those issues through the next maintenance window."
+        },
+        {
+          "id": "rollout-note:3",
+          "filename": "rollout-note.txt",
+          "start_word": 135,
+          "end_word": 201,
+          "snippet": "The telemetry system was deployed at North Hospital. The support dashboard migrated from REST polling to webhooks. The support dashboard deployment site has not been recorded. The telemetry service and the dashboard have separate release records. Support agents should use the dashboard migration notes when diagnosing a webhook delivery problem. The operator records each delivery attempt by date and checks whether the destination verified the event."
+        }
+      ],
+      "retrieval": [
+        {
+          "id": "Q1",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.7661673515588661
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4244773640917161
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4024834098652075
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.40182065378550613
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.39562348710368545
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.3927471818701289
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.3650465716435485
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.3471258386113001
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "The emergency contact for the Sunday backup window is radio channel 47.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 337,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q2",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.7274842695882494
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.5992620765942956
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.5700379353784294
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4911482334136963
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.4801976978778839
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4679075796659251
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.41661645223547394
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.4119338393211365
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "On Tuesdays, the offline appointment registry restarts at 06:45.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 341,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q3",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6822337115476644
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.6384639930267335
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.5205170381531454
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.5205061590822389
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.49857379491847165
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.48443628801215577
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4808924926125253
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4554442031549173
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "As portas para participantes abrem às 09:10.",
+              "ranks": [
+                5
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": false,
+            "4": false,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 456,
+          "complete_within_tokens": {
+            "256": false,
+            "512": false
+          }
+        },
+        {
+          "id": "Q4",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.7298451662063599
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.7233886122703552
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.6466636657714844
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.6090692644756605
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6063252687454224
+            },
+            {
+              "chunk_id": "oficina-equipe:3",
+              "score": 0.5203607082366943
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.5010069758000071
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.49208441329505614
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A entrada dos voluntários abre às 07:55.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 444,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q5",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.6851751804351807
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.507717282039958
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.49536576894725837
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4859864107362286
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4777903699216359
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.47317564487457275
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.45051565471384936
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.44989219307899475
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "O último dia para solicitar reembolso integral é 12 de junho.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 358,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q6",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.7065098496231395
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.4961577801751431
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4942923040898968
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.4466250208988798
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.41517407433754894
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4096259542965254
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.3790914159200863
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.37260820702363295
+            }
+          ],
+          "evidence": [
+            {
+              "document": "rollout-note.txt",
+              "quote": "The support dashboard migrated from REST polling to webhooks.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 305,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q7",
+          "hits": [
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.6579357385635423
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.6278948035365577
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.5655939837936182
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.5194915223424729
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.4217840479741075
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.3898160341436868
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.38346385955810813
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.3649191449606688
+            }
+          ],
+          "evidence": [
+            {
+              "document": "field-trial.txt",
+              "quote": "The field trial ended in February 2026.",
+              "ranks": [
+                1
+              ]
+            },
+            {
+              "document": "rollout-note.txt",
+              "quote": "The public rollout ended in November 2026.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 316,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q8",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.6787338256835938
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.622079610824585
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.6143795251846313
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.5669058561325073
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.5468370048306597
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.48722904920578003
+            },
+            {
+              "chunk_id": "oficina-equipe:3",
+              "score": 0.45451778173446655
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.44257151738235534
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "As portas para participantes abrem às 09:10.",
+              "ranks": [
+                2
+              ]
+            },
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A entrada dos voluntários abre às 07:55.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 471,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q9",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.7272718169472167
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.5401108425888672
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4978472439510149
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4688565889341674
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.43708631021298827
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.43682871194142525
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.42671892881860707
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.4194607388651812
+            }
+          ],
+          "evidence": [],
+          "complete_at": null,
+          "intact_in_index": null,
+          "tokens_at_4": 330,
+          "complete_within_tokens": {
+            "256": null,
+            "512": null
+          }
+        },
+        {
+          "id": "Q10",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.2762184739112854
+            },
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.2690022885799408
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.26221972703933716
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.2581486701965332
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.24422873556613922
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.24408454430355275
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.24110890924930573
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.23804582584177458
+            }
+          ],
+          "evidence": [],
+          "complete_at": null,
+          "intact_in_index": null,
+          "tokens_at_4": 431,
+          "complete_within_tokens": {
+            "256": null,
+            "512": null
+          }
+        },
+        {
+          "id": "Q11",
+          "hits": [
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.6699620088923579
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.5016368181001194
+            },
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.4124796390533447
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.3900124430656433
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.35029222668959126
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.3407201374006359
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.32742705941200256
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.32280414240385014
+            }
+          ],
+          "evidence": [
+            {
+              "document": "clinic-guide.txt",
+              "quote": "A red indicator on that controller means the temperature sensor needs attention",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 312,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q12",
+          "hits": [
+            {
+              "chunk_id": "oficina-guia:2",
+              "score": 0.629403911268479
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.6087420815979204
+            },
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.5986905933206931
+            },
+            {
+              "chunk_id": "oficina-equipe:2",
+              "score": 0.4919303064387863
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.47421285510063504
+            },
+            {
+              "chunk_id": "oficina-equipe:3",
+              "score": 0.43596443915579164
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.39148055340407784
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.389085531234744
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-guia.txt",
+              "quote": "O público chega pela entrada principal",
+              "ranks": [
+                2
+              ]
+            },
+            {
+              "document": "oficina-guia.txt",
+              "quote": "Os instrutores recebem seus materiais pela porta lateral.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 471,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q13",
+          "hits": [
+            {
+              "chunk_id": "oficina-equipe:1",
+              "score": 0.5056001694679313
+            },
+            {
+              "chunk_id": "oficina-equipe:3",
+              "score": 0.49520261571415136
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.48975971280096253
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.45181665883809274
+            },
+            {
+              "chunk_id": "oficina-guia:3",
+              "score": 0.43467475279196377
+            },
+            {
+              "chunk_id": "oficina-guia:1",
+              "score": 0.425942910490719
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.42189023690434446
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.41900561991317375
+            }
+          ],
+          "evidence": [
+            {
+              "document": "oficina-equipe.txt",
+              "quote": "A chave deve ser entregue no balcão do prédio.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 386,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q14",
+          "hits": [
+            {
+              "chunk_id": "field-trial:1",
+              "score": 0.6463822511662406
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.6343545288760541
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.4702915811886288
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.44724946899709006
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.43889806618375204
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.43461674451828314
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4311428286007438
+            },
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.424035783054578
+            }
+          ],
+          "evidence": [
+            {
+              "document": "field-trial.txt",
+              "quote": "An engineer checks that every serial number matches its case report form before a unit is cleared for use.",
+              "ranks": [
+                2
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 323,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        },
+        {
+          "id": "Q15",
+          "hits": [
+            {
+              "chunk_id": "rollout-note:3",
+              "score": 0.7047453136666215
+            },
+            {
+              "chunk_id": "rollout-note:1",
+              "score": 0.4909325090328609
+            },
+            {
+              "chunk_id": "clinic-guide:3",
+              "score": 0.48369797967064265
+            },
+            {
+              "chunk_id": "rollout-note:2",
+              "score": 0.4832658623675765
+            },
+            {
+              "chunk_id": "clinic-guide:2",
+              "score": 0.4781581590913082
+            },
+            {
+              "chunk_id": "clinic-guide:1",
+              "score": 0.4762953349615935
+            },
+            {
+              "chunk_id": "field-trial:3",
+              "score": 0.43271436886277015
+            },
+            {
+              "chunk_id": "field-trial:2",
+              "score": 0.4064959949102399
+            }
+          ],
+          "evidence": [
+            {
+              "document": "rollout-note.txt",
+              "quote": "The telemetry system was deployed at North Hospital.",
+              "ranks": [
+                1
+              ]
+            },
+            {
+              "document": "rollout-note.txt",
+              "quote": "The support dashboard migrated from REST polling to webhooks.",
+              "ranks": [
+                1
+              ]
+            }
+          ],
+          "complete_at": {
+            "2": true,
+            "4": true,
+            "8": true
+          },
+          "intact_in_index": true,
+          "tokens_at_4": 305,
+          "complete_within_tokens": {
+            "256": true,
+            "512": true
+          }
+        }
+      ]
+    }
+  }
+}

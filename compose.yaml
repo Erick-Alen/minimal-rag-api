@@ -1,0 +1,37 @@
+services:
+  api:
+    build: .
+    network_mode: host
+    command: ["uvicorn", "minimal_rag.main:app", "--host", "127.0.0.1", "--port", "${RAG_API_PORT:-18080}"]
+    environment:
+      RAG_DATABASE_URL: postgresql://rag:rag@127.0.0.1:${RAG_POSTGRES_PORT:-15432}/rag
+      RAG_EMBED_URL: ${RAG_EMBED_URL:-http://127.0.0.1:18081}
+      RAG_CHAT_URL: ${RAG_CHAT_URL:-http://127.0.0.1:18082}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:${RAG_API_PORT:-18080}/openapi.json', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+      start_period: 5s
+  db:
+    image: pgvector/pgvector:0.8.7-pg17-bookworm
+    environment:
+      POSTGRES_DB: rag
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+    ports:
+      - "127.0.0.1:${RAG_POSTGRES_PORT:-15432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "rag", "-d", "rag"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+
+volumes:
+  postgres_data:

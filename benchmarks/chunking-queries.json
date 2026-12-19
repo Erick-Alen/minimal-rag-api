@@ -1,0 +1,7 @@
+[
+{"id": "Q11", "question": "Which light indicates a faulty temperature sensor on the vaccine refrigerator?", "evidence": [{"document": "clinic-guide.txt", "quote": "A red indicator on that controller means the temperature sensor needs attention"}], "answer_terms": ["red"]},
+    {"id": "Q12", "question": "Onde entra quem dá aula e onde entra quem participa da oficina?", "evidence": [{"document": "oficina-guia.txt", "quote": "O público chega pela entrada principal"}, {"document": "oficina-guia.txt", "quote": "Os instrutores recebem seus materiais pela porta lateral."}], "answer_terms": ["entrada principal", "porta lateral"]},
+    {"id": "Q13", "question": "Onde a chave da oficina deve ser devolvida?", "evidence": [{"document": "oficina-equipe.txt", "quote": "A chave deve ser entregue no balcão do prédio."}], "answer_terms": ["balcão"]},
+    {"id": "Q14", "question": "What has to match the case report form before a returned water sensor is cleared for use?", "evidence": [{"document": "field-trial.txt", "quote": "An engineer checks that every serial number matches its case report form before a unit is cleared for use."}], "answer_terms": ["serial number"]},
+    {"id": "Q15", "question": "Which system went live at North Hospital and which system moved to webhooks?", "evidence": [{"document": "rollout-note.txt", "quote": "The telemetry system was deployed at North Hospital."}, {"document": "rollout-note.txt", "quote": "The support dashboard migrated from REST polling to webhooks."}], "answer_terms": ["telemetry", "support dashboard"]}
+]
